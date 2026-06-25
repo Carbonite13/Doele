@@ -1,0 +1,11 @@
+# ignore env files
+.env
+.env*
+
+# ignore ide files
+.vscode
+.agents
+
+# node files
+node_modules/
+package-lock.json
